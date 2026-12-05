@@ -552,7 +552,8 @@ function openCamp(c){
   ${c.texto?`<p class="bio">${esc(c.texto)}</p>`:(k?`<p class="bio">${esc(k.conceito)}</p>`:'')}
   ${imgs.length?'':`<div class="ednote"><span>${esc(c.status||'Em produção')}: as fotos completas deste editorial chegam em breve.</span>${k?`<button type="button" class="btn sm ghost" data-cat="${esc(k.id)}">Ver modelos ${esc(k.nome)} →</button>`:''}</div>`}
   ${ms.length?`<div class="chips">${ms.map(m=>`<span class="l" style="cursor:pointer" data-go="${esc(m.id)}">${esc(m.nome)}</span>`).join('')}</div>`:''}
-  <div class="pgrid">${[c.capa].concat(imgs).filter(Boolean).map(s=>`<figure data-src="${esc(s)}">${ph({nome:c.titulo},s,{alt:'Editorial '+c.titulo})}</figure>`).join('')}</div>`);
+  <div class="pgrid">${(imgs.length?imgs:[c.capa]).filter(Boolean).map(x=>{const s=typeof x==='string'?x:x.src,mo=typeof x==='string'?[]:[].concat(x.modelo||[]).map(id=>M.find(m=>m.id===id)).filter(Boolean);
+    return `<figure data-src="${esc(s)}">${ph({nome:c.titulo},s,{alt:'Editorial '+c.titulo+(mo.length?' com '+mo.map(m=>m.nome).join(' e '):'')})}${mo.length?`<figcaption>${mo.map(m=>`<span style="cursor:pointer" data-go="${esc(m.id)}">${esc(m.nome)} ↗</span>`).join(' · ')}</figcaption>`:''}</figure>`}).join('')}</div>`);
 }
 function close(){
   if(pm.hidden)return;pm.hidden=true;pm.innerHTML='';document.body.classList.remove('lock');

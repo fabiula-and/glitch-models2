@@ -2,9 +2,9 @@
  "_como_editar": [
   "Editoriais feitos pela Glitch Studio. Cada bloco é um editorial.",
   "categoria: neo-muse, neural, offmodel ou raw. Os modelos dessa categoria aparecem no editorial (ou liste ids em 'modelos' para escolher só alguns).",
-  "capa: foto de capa na pasta images/. imagens: lista com as fotos do editorial; enquanto estiver vazia, aparece o aviso de 'Em produção'.",
   "status: texto da etiqueta verde no card (ex.: Em produção). Deixe vazio quando o editorial estiver pronto.",
-  "texto: descrição opcional; se vazio, usa a definição da categoria."
+  "texto: descrição opcional; se vazio, usa a definição da categoria.",
+  "capa: foto de capa (pasta images/). imagens: fotos do editorial, cada uma como {\"src\": arquivo, \"modelo\": id do modelo}; o nome do modelo aparece embaixo da foto. Enquanto 'imagens' estiver vazia, aparece o aviso de 'Em produção'."
  ],
  "campanhas": [
   {
@@ -12,44 +12,164 @@
    "titulo": "The New Icons",
    "categoria": "neo-muse",
    "tipo": "Editorial",
-   "status": "Em produção",
+   "status": "",
    "texto": "",
-   "capa": "neo-muse-mia-petronilia-capa.jpg",
-   "imagens": [],
-   "modelos": []
+   "capa": "editorial-the-new-icons-01.jpg",
+   "imagens": [
+    {
+     "src": "editorial-the-new-icons-01.jpg",
+     "modelo": "mia-petronilia"
+    },
+    {
+     "src": "editorial-the-new-icons-02.jpg",
+     "modelo": "elara-voss"
+    },
+    {
+     "src": "editorial-the-new-icons-03.jpg",
+     "modelo": "vanessa-vega"
+    },
+    {
+     "src": "editorial-the-new-icons-04.jpg",
+     "modelo": "sasha"
+    }
+   ],
+   "modelos": [
+    "mia-petronilia",
+    "elara-voss",
+    "vanessa-vega",
+    "sasha"
+   ]
   },
   {
    "id": "reality-recoded",
-   "titulo": "Reality, Recoded",
+   "titulo": "City Edit",
    "categoria": "neural",
    "tipo": "Editorial",
-   "status": "Em produção",
+   "status": "",
    "texto": "",
-   "capa": "neural-sofia-capa.jpg",
-   "imagens": [],
-   "modelos": []
+   "capa": "editorial-reality-recoded-01.jpg",
+   "imagens": [
+    {
+     "src": "editorial-reality-recoded-01.jpg",
+     "modelo": [
+      "noah-ribeiro",
+      "alejandra"
+     ]
+    },
+    {
+     "src": "editorial-reality-recoded-02.jpg",
+     "modelo": [
+      "felipe-rocha",
+      "rafaela"
+     ]
+    },
+    {
+     "src": "editorial-reality-recoded-03.jpg",
+     "modelo": [
+      "mariana-alves"
+     ]
+    },
+    {
+     "src": "editorial-reality-recoded-04.jpg",
+     "modelo": [
+      "mauricio"
+     ]
+    }
+   ],
+   "modelos": [
+    "noah-ribeiro",
+    "alejandra",
+    "felipe-rocha",
+    "rafaela",
+    "mariana-alves",
+    "mauricio"
+   ]
   },
   {
    "id": "no-signal",
    "titulo": "No Signal",
    "categoria": "offmodel",
    "tipo": "Editorial",
-   "status": "Em produção",
+   "status": "",
    "texto": "",
-   "capa": "offmodel-manu-capa.jpg",
-   "imagens": [],
-   "modelos": []
+   "capa": "editorial-no-signal-01.jpg",
+   "imagens": [
+    {
+     "src": "editorial-no-signal-01.jpg",
+     "modelo": [
+      "thais",
+      "paula"
+     ]
+    },
+    {
+     "src": "editorial-no-signal-02.jpg",
+     "modelo": [
+      "rui-teixeira"
+     ]
+    },
+    {
+     "src": "editorial-no-signal-03.jpg",
+     "modelo": [
+      "santino-alvarez",
+      "manu"
+     ]
+    },
+    {
+     "src": "editorial-no-signal-04.jpg",
+     "modelo": [
+      "alvaro-blanco"
+     ]
+    }
+   ],
+   "modelos": [
+    "thais",
+    "paula",
+    "rui-teixeira",
+    "santino-alvarez",
+    "manu",
+    "alvaro-blanco"
+   ]
   },
   {
    "id": "seen",
    "titulo": "Seen",
    "categoria": "raw",
    "tipo": "Editorial",
-   "status": "Em produção",
+   "status": "",
    "texto": "",
-   "capa": "raw-liana-capa.jpg",
-   "imagens": [],
-   "modelos": []
+   "capa": "editorial-seen-03.jpg",
+   "imagens": [
+    {
+     "src": "editorial-seen-01.jpg",
+     "modelo": [
+      "aurora"
+     ]
+    },
+    {
+     "src": "editorial-seen-02.jpg",
+     "modelo": [
+      "liana"
+     ]
+    },
+    {
+     "src": "editorial-seen-03.jpg",
+     "modelo": [
+      "aurora",
+      "liana"
+     ]
+    },
+    {
+     "src": "editorial-seen-04.jpg",
+     "modelo": [
+      "saulo-villar"
+     ]
+    }
+   ],
+   "modelos": [
+    "aurora",
+    "liana",
+    "saulo-villar"
+   ]
   }
  ]
 }
