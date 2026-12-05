@@ -1,7 +1,55 @@
 {
  "_como_editar": [
-  "Cada campanha é um bloco. tipo: Campanha, Editorial ou Comercial. modelos: lista de ids dos modelos que aparecem.",
-  "capa e imagens: arquivos na pasta images/. Enquanto a lista estiver vazia, o site mostra 'Em produção'."
+  "Editoriais feitos pela Glitch Studio. Cada bloco é um editorial.",
+  "categoria: neo-muse, neural, offmodel ou raw. Os modelos dessa categoria aparecem no editorial (ou liste ids em 'modelos' para escolher só alguns).",
+  "capa: foto de capa na pasta images/. imagens: lista com as fotos do editorial; enquanto estiver vazia, aparece o aviso de 'Em produção'.",
+  "status: texto da etiqueta verde no card (ex.: Em produção). Deixe vazio quando o editorial estiver pronto.",
+  "texto: descrição opcional; se vazio, usa a definição da categoria."
  ],
- "campanhas": []
+ "campanhas": [
+  {
+   "id": "the-new-icons",
+   "titulo": "The New Icons",
+   "categoria": "neo-muse",
+   "tipo": "Editorial",
+   "status": "Em produção",
+   "texto": "",
+   "capa": "neo-muse-mia-petronilia-capa.jpg",
+   "imagens": [],
+   "modelos": []
+  },
+  {
+   "id": "reality-recoded",
+   "titulo": "Reality, Recoded",
+   "categoria": "neural",
+   "tipo": "Editorial",
+   "status": "Em produção",
+   "texto": "",
+   "capa": "neural-sofia-capa.jpg",
+   "imagens": [],
+   "modelos": []
+  },
+  {
+   "id": "no-signal",
+   "titulo": "No Signal",
+   "categoria": "offmodel",
+   "tipo": "Editorial",
+   "status": "Em produção",
+   "texto": "",
+   "capa": "offmodel-manu-capa.jpg",
+   "imagens": [],
+   "modelos": []
+  },
+  {
+   "id": "seen",
+   "titulo": "Seen",
+   "categoria": "raw",
+   "tipo": "Editorial",
+   "status": "Em produção",
+   "texto": "",
+   "capa": "raw-liana-capa.jpg",
+   "imagens": [],
+   "modelos": []
+  }
+ ]
 }

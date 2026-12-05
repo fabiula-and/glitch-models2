@@ -28,7 +28,7 @@
    "id": "neural",
    "nome": "Neural",
    "sub": "Reality, recoded",
-   "conceito": "Identidades digitais experimentais, futuristas e com estética tecnológica."
+   "conceito": "Modelos digitais versáteis, com perfil comercial e ampla aplicabilidade em campanhas de marcas."
   },
   {
    "id": "offmodel",
@@ -317,9 +317,10 @@
     "Maquiagem leve",
     "Editorial",
     "Beleza",
-    "Comercial"
+    "Comercial",
+    "Ascendência japonesa parcial"
    ],
-   "bio": "Pele clara a média, de subtom quente; cabelo preto ou castanho muito escuro, médio, levemente ondulado e volumoso, com franja; olhos castanhos; sobrancelhas escuras e definidas; rosto oval, com traços suaves; nariz delicado; lábios médios e bem definidos; maquiagem discreta com destaque para os olhos; expressão serena e olhar direto.",
+   "bio": "Pele clara a média, de subtom quente; cabelo preto ou castanho muito escuro, médio, levemente ondulado e volumoso, com franja; olhos castanhos; sobrancelhas escuras e definidas; rosto oval, com traços suaves; nariz delicado; lábios médios e bem definidos; maquiagem discreta com destaque para os olhos; expressão serena e olhar direto.; Ascendência japonesa parcial e sutil, sem alterar os traços principais nem a identidade facial já estabelecida.",
    "fotos": {
     "capa": "neo-muse-mia-petronilia-capa.jpg",
     "hover": ""
@@ -596,9 +597,65 @@
    "ativo": true
   },
   {
-   "id": "marco",
+   "id": "pedro-santorino",
+   "codigo": "GM-036",
+   "nome": "Pedro Santorino",
+   "categoria": "neo-muse",
+   "situacao": "Disponível",
+   "ativo": false,
+   "idade": [
+    20,
+    22
+   ],
+   "aparencia": "",
+   "altura": "",
+   "proporcoes": "",
+   "cabelo": "",
+   "olhos": "",
+   "distintivos": "",
+   "tags": [
+    "Masculino",
+    "Pele clara",
+    "Subtom neutro",
+    "Cabelo loiro-escuro",
+    "Cabelo médio",
+    "Cabelo ondulado",
+    "Corte em camadas",
+    "Volume natural",
+    "Repartido ao meio",
+    "Olhos verdes",
+    "Olhos claros",
+    "Sobrancelhas naturais",
+    "Mandíbula definida",
+    "Sem barba",
+    "Beleza clássica",
+    "Jovem adulto",
+    "Editorial",
+    "Moda contemporânea"
+   ],
+   "bio": "Pele clara a média, de subtom neutro a levemente quente; cabelo loiro-escuro a castanho-claro, médio, espesso e levemente ondulado, com camadas e volume natural, repartido ao meio e caindo em mechas sobre a testa; olhos claros entre verde e avelã; sobrancelhas castanho-claras, cheias e naturais; rosto oval levemente angular; maçãs do rosto discretamente definidas; mandíbula marcada; nariz reto; lábios médios; sem barba; expressão neutra e olhar direto.",
+   "fotos": {
+    "capa": "neo-muse-pedro-santorino-capa.jpg",
+    "hover": ""
+   },
+   "portfolio": [
+    {
+     "src": "neo-muse-pedro-santorino-capa.jpg",
+     "tipo": "retrato"
+    }
+   ],
+   "aplicacoes": [
+    "E-commerce",
+    "Catálogos",
+    "Campanhas",
+    "Editoriais",
+    "Beleza e acessórios"
+   ]
+  },
+  {
+   "id": "marco-fontes",
    "codigo": "GM-053",
-   "nome": "Marco",
+   "nome": "Marco Fontes",
    "categoria": "neo-muse",
    "situacao": "Disponível",
    "ativo": false,
@@ -610,16 +667,18 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Pendente de validação visual",
+    "Características físicas ainda não confirmadas."
    ],
-   "bio": "",
+   "bio": "Aguardando associação à fotografia original. Não há imagem identificada com segurança para descrever características físicas sem inventar informações.",
    "fotos": {
-    "capa": "neo-muse-marco-capa.jpg",
+    "capa": "neo-muse-marco-fontes-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neo-muse-marco-capa.jpg",
+     "src": "neo-muse-marco-fontes-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -632,13 +691,16 @@
    ]
   },
   {
-   "id": "melissa",
+   "id": "melissa-farias",
    "codigo": "GM-054",
-   "nome": "Melissa",
+   "nome": "Melissa Farias",
    "categoria": "neo-muse",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -646,16 +708,31 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Pele muito clara",
+    "Subtom neutro",
+    "Cabelo preto",
+    "Cabelo curto",
+    "Corte bob",
+    "Franja reta curta",
+    "Olhos castanho-escuros",
+    "Sobrancelhas descoloridas",
+    "Sardas discretas",
+    "Traços delicados",
+    "Beleza natural",
+    "Editorial",
+    "Beauty",
+    "Moda contemporânea",
+    "Alternativo"
    ],
-   "bio": "",
+   "bio": "Pele muito clara, de subtom neutro a levemente rosado; cabelo preto, curto, liso e denso, em corte bob reto na altura do maxilar, com franja curta e reta; olhos castanho-escuros; sobrancelhas descoloridas, claras e pouco marcadas; rosto oval levemente alongado, com traços delicados; nariz estreito e reto; lábios médios; sardas muito discretas e pequenas marcas naturais no rosto; expressão neutra e olhar direto.",
    "fotos": {
-    "capa": "neo-muse-melissa-capa.jpg",
+    "capa": "neo-muse-melissa-farias-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neo-muse-melissa-capa.jpg",
+     "src": "neo-muse-melissa-farias-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -668,13 +745,16 @@
    ]
   },
   {
-   "id": "irma",
+   "id": "irma-schneider",
    "codigo": "GM-055",
-   "nome": "Irma",
+   "nome": "Irma Schneider",
    "categoria": "neo-muse",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -682,16 +762,30 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Alemã",
+    "Loiro-escuro",
+    "Cabelo longo",
+    "Ondas naturais",
+    "Cachos soltos",
+    "Cabelo volumoso",
+    "Olhos azul-acinzentados",
+    "Pele clara",
+    "Sobrancelhas definidas",
+    "Rosto oval",
+    "Beleza natural",
+    "Editorial",
+    "Beauty",
+    "Moda contemporânea"
    ],
-   "bio": "",
+   "bio": "Pele clara de subtom neutro a levemente quente; cabelo loiro-escuro a castanho-claro, longo, muito volumoso, com ondas e cachos soltos; olhos azul-acinzentados; sobrancelhas castanho-claras e definidas; rosto oval; maçãs do rosto suaves; nariz reto e delicado; lábios médios e bem delineados; expressão serena e olhar direto.",
    "fotos": {
-    "capa": "neo-muse-irma-capa.jpg",
+    "capa": "neo-muse-irma-schneider-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neo-muse-irma-capa.jpg",
+     "src": "neo-muse-irma-schneider-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -704,13 +798,16 @@
    ]
   },
   {
-   "id": "marta",
+   "id": "marta-carvalho",
    "codigo": "GM-056",
-   "nome": "Marta",
+   "nome": "Marta Carvalho",
    "categoria": "neo-muse",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -718,16 +815,29 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Pele escura",
+    "Subtom quente",
+    "Cabelo preto",
+    "Cabelo longo",
+    "Cabelo cacheado",
+    "Cabelo volumoso",
+    "Olhos castanho-escuros",
+    "Sobrancelhas marcadas",
+    "Lábios cheios",
+    "Beleza natural",
+    "Editorial",
+    "Beauty",
+    "Moda contemporânea"
    ],
-   "bio": "",
+   "bio": "Pele escura de subtom quente; cabelo preto, muito longo, volumoso e cacheado, com textura definida e risca central; olhos castanho-escuros; sobrancelhas escuras, cheias e bem definidas; rosto oval levemente alongado; maçãs do rosto suaves e marcadas; nariz proporcional; lábios cheios e bem delineados; expressão serena e olhar direto.",
    "fotos": {
-    "capa": "neo-muse-marta-capa.jpg",
+    "capa": "neo-muse-marta-carvalho-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neo-muse-marta-capa.jpg",
+     "src": "neo-muse-marta-carvalho-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -740,13 +850,16 @@
    ]
   },
   {
-   "id": "amaya",
+   "id": "amaya-castillo",
    "codigo": "GM-057",
-   "nome": "Amaya",
+   "nome": "Amaya Castillo",
    "categoria": "neo-muse",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -754,16 +867,31 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Cabelo castanho-escuro",
+    "Cabelo curto",
+    "Corte bob",
+    "Risca central",
+    "Olhos verdes",
+    "Olhos avelã",
+    "Sobrancelhas marcadas",
+    "Pele clara",
+    "Traços definidos",
+    "Beleza natural",
+    "Editorial",
+    "Presença",
+    "Expressividade",
+    "Protagonismo visual",
+    "Moda contemporânea."
    ],
-   "bio": "",
+   "bio": "Pele clara de subtom neutro a quente; cabelo castanho-escuro, curto, na altura do maxilar/ombros, com risca central e textura levemente ondulada; olhos claros verde-acinzentados com nuances de avelã; sobrancelhas castanhas, espessas e bem definidas; rosto oval com contornos suaves; nariz reto e delicado; lábios médios a cheios, bem delineados; expressão séria e olhar direto.",
    "fotos": {
-    "capa": "neo-muse-amaya-capa.jpg",
+    "capa": "neo-muse-amaya-castillo-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neo-muse-amaya-capa.jpg",
+     "src": "neo-muse-amaya-castillo-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -776,9 +904,9 @@
    ]
   },
   {
-   "id": "rebeca",
+   "id": "rebeca-macedo",
    "codigo": "GM-058",
-   "nome": "Rebeca",
+   "nome": "Rebeca Macedo",
    "categoria": "neo-muse",
    "situacao": "Disponível",
    "ativo": false,
@@ -790,16 +918,18 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Pendente de validação visual",
+    "Características físicas ainda não confirmadas."
    ],
-   "bio": "",
+   "bio": "Aguardando associação à fotografia original. Não há imagem identificada com segurança para descrever características físicas sem inventar informações.",
    "fotos": {
-    "capa": "neo-muse-rebeca-capa.jpg",
+    "capa": "neo-muse-rebeca-macedo-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neo-muse-rebeca-capa.jpg",
+     "src": "neo-muse-rebeca-macedo-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -812,13 +942,16 @@
    ]
   },
   {
-   "id": "melinda",
+   "id": "melinda-costa",
    "codigo": "GM-059",
-   "nome": "Melinda",
+   "nome": "Melinda Costa",
    "categoria": "neo-muse",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -826,16 +959,31 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Pele morena clara",
+    "Subtom quente",
+    "Cabelo castanho-escuro",
+    "Cabelo cacheado",
+    "Cachos definidos",
+    "Cabelo volumoso",
+    "Comprimento médio",
+    "Olhos castanhos",
+    "Sobrancelhas naturais",
+    "Rosto oval",
+    "Beleza natural",
+    "Editorial",
+    "Beauty",
+    "Moda contemporânea",
+    "Lifestyle"
    ],
-   "bio": "",
+   "bio": "Pele morena clara a média, de subtom quente e dourado; cabelo castanho-escuro, muito volumoso, naturalmente cacheado, com cachos pequenos a médios bem definidos e comprimento na altura dos ombros; olhos castanhos; sobrancelhas escuras, cheias e naturais; rosto oval levemente alongado, com maçãs do rosto suaves; nariz proporcional e delicado; lábios médios a cheios, bem delineados; expressão serena e olhar direto.",
    "fotos": {
-    "capa": "neo-muse-melinda-capa.jpg",
+    "capa": "neo-muse-melinda-costa-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neo-muse-melinda-capa.jpg",
+     "src": "neo-muse-melinda-costa-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -848,13 +996,16 @@
    ]
   },
   {
-   "id": "janine",
+   "id": "janine-vasconcelos",
    "codigo": "GM-060",
-   "nome": "Janine",
+   "nome": "Janine Vasconcelos",
    "categoria": "neo-muse",
    "situacao": "Disponível",
-   "ativo": false,
-   "idade": null,
+   "ativo": true,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -862,16 +1013,33 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Ruivo acobreado",
+    "Cabelo longo",
+    "Cabelo liso",
+    "Franja cortina",
+    "Olhos verdes",
+    "Olhos avelã",
+    "Pele muito clara",
+    "Subtom rosado",
+    "Sardas",
+    "Sobrancelhas ruivas",
+    "Beleza natural",
+    "Traços delicados",
+    "Editorial",
+    "Beauty",
+    "Lifestyle",
+    "Moda contemporânea",
+    "Comercial"
    ],
-   "bio": "",
+   "bio": "Pele muito clara, de subtom neutro a levemente rosado; cabelo ruivo acobreado intenso, longo, liso e volumoso, com franja cortina levemente desfiada; olhos claros verde-avelã; sobrancelhas ruivas, naturais e delicadas; rosto oval com contornos suaves; nariz pequeno e delicado; lábios médios, de tonalidade rosada; sardas numerosas e evidentes distribuídas pelo nariz, bochechas e testa; pescoço alongado; expressão serena e olhar direto.",
    "fotos": {
-    "capa": "neo-muse-janine-capa.jpg",
+    "capa": "neo-muse-janine-vasconcelos-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neo-muse-janine-capa.jpg",
+     "src": "neo-muse-janine-vasconcelos-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -884,13 +1052,16 @@
    ]
   },
   {
-   "id": "emma",
+   "id": "emma-whitaker",
    "codigo": "GM-061",
-   "nome": "Emma",
+   "nome": "Emma Whitaker",
    "categoria": "neo-muse",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -898,16 +1069,36 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Cabelo loiro",
+    "Loiro bege",
+    "Raiz mais escura",
+    "Cabelo médio",
+    "Corte na altura dos ombros",
+    "Camadas suaves",
+    "Risca central",
+    "Olhos claros",
+    "Olhos azul-esverdeados",
+    "Pele clara",
+    "Subtom neutro",
+    "Sobrancelhas definidas",
+    "Traços delicados",
+    "Beleza natural",
+    "Editorial",
+    "Beauty",
+    "Moda contemporânea",
+    "Presença",
+    "Expressividade",
+    "Protagonismo visual"
    ],
-   "bio": "",
+   "bio": "Pele clara, de subtom neutro a levemente quente; cabelo loiro escuro a loiro bege, de comprimento médio na altura dos ombros, com camadas suaves, volume natural e risca central; raiz castanho-clara discretamente aparente; olhos claros entre azul e verde-acinzentado; sobrancelhas castanho-claras, cheias e bem definidas; rosto oval com contornos suaves e simétricos; nariz reto e delicado; lábios médios, bem delineados; expressão serena e olhar direto.",
    "fotos": {
-    "capa": "neo-muse-emma-capa.jpg",
+    "capa": "neo-muse-emma-whitaker-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neo-muse-emma-capa.jpg",
+     "src": "neo-muse-emma-whitaker-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -920,13 +1111,16 @@
    ]
   },
   {
-   "id": "eloween",
+   "id": "eloween-moreau",
    "codigo": "GM-062",
-   "nome": "Eloween",
+   "nome": "Eloween Moreau",
    "categoria": "neo-muse",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -934,16 +1128,28 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Ruiva",
+    "Cabelo acobreado",
+    "Cabelo longo",
+    "Cabelo ondulado",
+    "Olhos verdes",
+    "Sardas",
+    "Pele clara",
+    "Sobrancelhas marcadas",
+    "Beleza natural",
+    "Editorial",
+    "Beauty",
+    "Moda contemporânea"
    ],
-   "bio": "",
+   "bio": "Pele clara de subtom neutro a quente, com sardas delicadas concentradas no nariz, bochechas e testa; cabelo ruivo acobreado, longo, volumoso e levemente ondulado, com risca central; olhos verdes claros; sobrancelhas castanho-avermelhadas, cheias e definidas; rosto oval levemente alongado; nariz reto e delicado; lábios médios e bem delineados; expressão serena e olhar direto.",
    "fotos": {
-    "capa": "neo-muse-eloween-capa.jpg",
+    "capa": "neo-muse-eloween-moreau-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neo-muse-eloween-capa.jpg",
+     "src": "neo-muse-eloween-moreau-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -956,13 +1162,16 @@
    ]
   },
   {
-   "id": "catarina",
+   "id": "catarina-matos",
    "codigo": "GM-063",
-   "nome": "Catarina",
+   "nome": "Catarina Matos",
    "categoria": "neo-muse",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -970,16 +1179,30 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Cabelo castanho-escuro",
+    "Cabelo longo",
+    "Risca central",
+    "Olhos castanhos",
+    "Sobrancelhas marcadas",
+    "Pele clara",
+    "Subtom quente",
+    "Rosto oval",
+    "Traços definidos",
+    "Beleza natural",
+    "Editorial",
+    "Beauty",
+    "Moda contemporânea",
+    "Presença."
    ],
-   "bio": "",
+   "bio": "Pele clara a média-clara, de subtom quente e levemente dourado; cabelo castanho-escuro, quase preto, longo, liso com movimento natural e risca central; olhos castanhos; sobrancelhas escuras, espessas e bem definidas; rosto oval com maçãs do rosto suavemente marcadas; nariz reto e proporcional; lábios médios a cheios, bem delineados; queixo delicado; expressão serena e olhar direto.",
    "fotos": {
-    "capa": "neo-muse-catarina-capa.jpg",
+    "capa": "neo-muse-catarina-matos-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neo-muse-catarina-capa.jpg",
+     "src": "neo-muse-catarina-matos-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -992,13 +1215,16 @@
    ]
   },
   {
-   "id": "aria",
+   "id": "aria-muller",
    "codigo": "GM-064",
-   "nome": "Aria",
+   "nome": "Aria Müller",
    "categoria": "neo-muse",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -1006,16 +1232,35 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Loiro bege",
+    "Loiro dourado",
+    "Cabelo longo",
+    "Cabelo ondulado",
+    "Ondas suaves",
+    "Volume natural",
+    "Risca central",
+    "Raiz mais escura",
+    "Olhos azuis",
+    "Pele clara",
+    "Subtom neutro",
+    "Sobrancelhas definidas",
+    "Rosto oval",
+    "Traços delicados",
+    "Beleza natural",
+    "Editorial",
+    "Beauty",
+    "Moda contemporânea",
+    "Comercial"
    ],
-   "bio": "",
+   "bio": "Pele clara, de subtom neutro a levemente quente; cabelo loiro bege dourado, longo, com ondas suaves e volume natural, risca central e raiz castanho-clara discretamente aparente; olhos azuis; sobrancelhas castanho-claras, naturais e bem definidas; rosto oval levemente alongado, com maçãs do rosto e mandíbula suavemente definidas; nariz reto e delicado; lábios médios, bem delineados; expressão serena e olhar direto.",
    "fotos": {
-    "capa": "neo-muse-aria-capa.jpg",
+    "capa": "neo-muse-aria-muller-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neo-muse-aria-capa.jpg",
+     "src": "neo-muse-aria-muller-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -1056,7 +1301,13 @@
     "Moda masculina",
     "Editorial",
     "Esportivo",
-    "Comercial"
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
    "bio": "Pele clara a média, de subtom quente; cabelo castanho-escuro, curto a médio, espesso, ondulado e volumoso, com topo mais longo e laterais aparadas; olhos castanhos, com possível nuance avelã; sobrancelhas escuras e marcadas; rosto oval levemente quadrado; maxilar definido; nariz reto; lábios médios; leves sardas ou pequenas marcas naturais no rosto; expressão tranquila e olhar direto.",
    "fotos": {
@@ -1107,7 +1358,14 @@
     "Beleza natural",
     "Editorial",
     "Moda casual",
-    "Estilo orgânico"
+    "Estilo orgânico",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
    "bio": "Pele clara, com subtom neutro a levemente rosado; cabelo ruivo acobreado, médio, muito cacheado e volumoso; olhos claros entre verde e azul; sardas evidentes no nariz e nas bochechas; sobrancelhas ruivas e naturais; rosto oval levemente alongado; nariz reto; lábios médios; barba e bigode ruivos, curtos e discretos; expressão tranquila e olhar direto.",
    "fotos": {
@@ -1158,7 +1416,13 @@
     "Jovem adulto",
     "Moda casual",
     "Editorial",
-    "Lifestyle"
+    "Lifestyle",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
    "bio": "Pele clara a média, com subtom neutro a levemente quente; cabelo castanho-escuro, médio, ondulado e volumoso, com textura natural e comprimento maior nas laterais e na nuca; olhos castanhos-escuros; sobrancelhas escuras e naturais; rosto oval levemente alongado; maxilar suave; nariz reto; lábios médios; pequenos brincos nas duas orelhas; expressão tranquila, com leve sorriso.",
    "fotos": {
@@ -1209,7 +1473,14 @@
     "Beleza masculina",
     "Esportivo",
     "Editorial",
-    "Moda casual"
+    "Moda casual",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
    "bio": "Pele clara a média, de subtom quente; cabelo castanho-escuro, muito curto, em corte rente estilo buzz cut; olhos claros, entre verde e avelã; sobrancelhas escuras, espessas e bem definidas; rosto oval levemente angular; maxilar marcado; nariz reto; lábios médios e volumosos; sem barba; expressão neutra e olhar direto.",
    "fotos": {
@@ -1261,7 +1532,13 @@
     "Streetwear",
     "Editorial",
     "Esportivo",
-    "Lifestyle"
+    "Lifestyle",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
    "bio": "Pele escura de subtom quente; cabelo preto, curto a médio, formado por locs curtas e espessas, distribuídas em volume no topo; olhos castanho-escuros; sobrancelhas escuras e naturais; rosto oval levemente alongado; maxilar suave e definido; nariz de base mais larga; lábios médios e volumosos; sem barba aparente; expressão serena e olhar direto.",
    "fotos": {
@@ -1313,7 +1590,13 @@
     "Beleza natural",
     "Beauty",
     "Editorial",
-    "Comercial"
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
    "bio": "Pele morena clara a média, de subtom quente; cabelo preto ou castanho muito escuro, longo, abundante, ondulado a cacheado solto, com risca lateral; olhos castanhos; sobrancelhas escuras, cheias e definidas; rosto oval, com traços harmoniosos; nariz de linhas suaves; lábios médios e bem definidos; maquiagem leve e polida; expressão serena, com leve sorriso.",
    "fotos": {
@@ -1366,7 +1649,13 @@
     "Beleza contemporânea",
     "Editorial",
     "Beleza",
-    "Comercial"
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
    "bio": "Pele clara a morena clara, de subtom neutro a quente; cabelo loiro com raiz castanho-escura aparente, comprimento médio, levemente ondulado e repartido ao meio; olhos claros, entre verde e cinza; sobrancelhas castanhas, definidas e naturais; rosto oval, com traços delicados e simétricos; nariz reto e delicado; lábios médios e bem definidos; maquiagem suave, com destaque para os olhos; expressão séria e olhar direto.",
    "fotos": {
@@ -1422,7 +1711,12 @@
     "Moda feminina",
     "Beauty",
     "Comercial",
-    "Lifestyle"
+    "Lifestyle",
+    "Publicidade",
+    "E-commerce",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
    "bio": "Pele morena clara a média, de subtom quente; cabelo castanho-escuro, muito longo, abundante, com ondas largas e bastante volume, repartido lateralmente; olhos castanhos, em tom mel; sobrancelhas escuras, cheias e bem definidas; rosto oval levemente alongado, com maçãs do rosto suaves; nariz reto e delicado; lábios médios e volumosos; pequena pinta próxima à região do rosto; brincos pequenos e discretos; expressão acolhedora, com leve sorriso.",
    "fotos": {
@@ -1478,7 +1772,12 @@
     "Moda casual",
     "Comercial",
     "Lifestyle",
-    "Editorial"
+    "Editorial",
+    "Publicidade",
+    "E-commerce",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
    "bio": "Brasileira de ascendência tailandesa; pele morena clara, de subtom quente; cabelo castanho muito escuro ou preto, longo, espesso, com ondas largas e bastante brilho, repartido próximo ao centro; olhos castanhos-escuros; sobrancelhas escuras, cheias e bem desenhadas; rosto oval levemente alongado; nariz reto e delicado; lábios médios e bem definidos; brincos pequenos e discretos; expressão serena, com sorriso suave.",
    "fotos": {
@@ -1532,7 +1831,13 @@
     "Editorial",
     "Beauty",
     "Lifestyle",
-    "Moda contemporânea"
+    "Moda contemporânea",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
    "bio": "Pele clara, com subtom neutro a levemente quente; cabelo ruivo acobreado, longo, muito volumoso, com ondas largas e textura natural; olhos castanhos, com reflexos âmbar; sobrancelhas castanho-avermelhadas, cheias e naturais; rosto oval, levemente alongado; nariz delicado e reto; lábios médios e bem definidos; sardas numerosas e visíveis no nariz, bochechas e testa; expressão serena, com leve sorriso.",
    "fotos": {
@@ -1555,13 +1860,16 @@
    "ativo": true
   },
   {
-   "id": "ricardo",
+   "id": "ricardo-mendes",
    "codigo": "GM-035",
-   "nome": "Ricardo",
+   "nome": "Ricardo Mendes",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    25,
+    27
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -1569,16 +1877,36 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Pele clara a média",
+    "Subtom quente",
+    "Cabelo castanho-escuro",
+    "Cabelo raspado",
+    "Olhos azul-esverdeados",
+    "Sobrancelhas marcadas",
+    "Barba curta",
+    "Mandíbula definida",
+    "Porte atlético",
+    "Ombros largos",
+    "Beleza masculina",
+    "Editorial",
+    "Moda contemporânea",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele clara a média, de subtom quente; cabelo castanho-escuro, muito curto, em corte raspado baixo; olhos claros, entre azul e verde; sobrancelhas escuras e marcadas; rosto de formato oval alongado, mandíbula definida, nariz reto e lábios médios; barba curta castanha, aparada, com bigode integrado; porte atlético, ombros largos e pescoço forte; expressão confiante e olhar direto.",
    "fotos": {
-    "capa": "neural-ricardo-capa.jpg",
+    "capa": "neural-ricardo-mendes-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-ricardo-capa.jpg",
+     "src": "neural-ricardo-mendes-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -1591,49 +1919,16 @@
    ]
   },
   {
-   "id": "pedro",
-   "codigo": "GM-036",
-   "nome": "Pedro",
-   "categoria": "neural",
-   "situacao": "Disponível",
-   "ativo": false,
-   "idade": null,
-   "aparencia": "",
-   "altura": "",
-   "proporcoes": "",
-   "cabelo": "",
-   "olhos": "",
-   "distintivos": "",
-   "tags": [
-    "Masculino"
-   ],
-   "bio": "",
-   "fotos": {
-    "capa": "neural-pedro-capa.jpg",
-    "hover": ""
-   },
-   "portfolio": [
-    {
-     "src": "neural-pedro-capa.jpg",
-     "tipo": "retrato"
-    }
-   ],
-   "aplicacoes": [
-    "E-commerce",
-    "Catálogos",
-    "Campanhas",
-    "Editoriais",
-    "Beleza e acessórios"
-   ]
-  },
-  {
-   "id": "matheus",
+   "id": "matheus-siqueira",
    "codigo": "GM-037",
-   "nome": "Matheus",
+   "nome": "Matheus Siqueira",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    24,
+    26
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -1641,16 +1936,39 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Pele negra",
+    "Subtom quente",
+    "Cabelo preto",
+    "Cabelo curto",
+    "Cabelo crespo",
+    "Corte fade",
+    "Olhos castanho-escuros",
+    "Sobrancelhas marcadas",
+    "Mandíbula definida",
+    "Barba curta",
+    "Beleza masculina",
+    "Aparência contemporânea",
+    "Moda masculina",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Sportswear",
+    "Fitness",
+    "Grooming",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele negra retinta, de subtom quente; cabelo preto, curto, crespo e denso, com topo em textura natural e laterais em fade baixo; olhos castanho-escuros; sobrancelhas escuras, cheias e bem definidas; rosto oval levemente alongado; maçãs do rosto discretamente marcadas; mandíbula definida; nariz de base média e dorso reto; lábios médios; barba muito curta e discreta na linha do maxilar e no queixo; expressão tranquila, com leve sorriso e olhar direto; apresentação limpa e contemporânea.",
    "fotos": {
-    "capa": "neural-matheus-capa.jpg",
+    "capa": "neural-matheus-siqueira-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-matheus-capa.jpg",
+     "src": "neural-matheus-siqueira-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -1663,13 +1981,16 @@
    ]
   },
   {
-   "id": "liam",
+   "id": "liam-bennett",
    "codigo": "GM-038",
-   "nome": "Liam",
+   "nome": "Liam Bennett",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -1677,16 +1998,36 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Pele clara",
+    "Cabelo castanho-claro",
+    "Cabelo penteado para trás",
+    "Olhos azul-acinzentados",
+    "Sobrancelhas cheias",
+    "Bigode fino",
+    "Barba no queixo",
+    "Stubble",
+    "Brinco de argola",
+    "Traços definidos",
+    "Jovem adulto",
+    "Editorial",
+    "Moda contemporânea",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele clara de subtom neutro a levemente quente; cabelo castanho-claro, curto a médio, penteado para trás com textura natural e laterais mais curtas; olhos claros entre azul e cinza; sobrancelhas castanhas, cheias e retas; rosto oval levemente alongado; nariz reto; lábios médios; bigode fino e curto com pequena área de barba no queixo e leve stubble na mandíbula; pequeno brinco de argola prateada na orelha esquerda; expressão neutra e olhar direto.",
    "fotos": {
-    "capa": "neural-liam-capa.jpg",
+    "capa": "neural-liam-bennett-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-liam-capa.jpg",
+     "src": "neural-liam-bennett-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -1699,13 +2040,16 @@
    ]
   },
   {
-   "id": "vicente",
+   "id": "vicente-almeida",
    "codigo": "GM-039",
-   "nome": "Vicente",
+   "nome": "Vicente Almeida",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    23,
+    25
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -1713,16 +2057,39 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Pele morena-clara",
+    "Subtom quente",
+    "Cabelo castanho-escuro",
+    "Cabelo curto",
+    "Topo volumoso",
+    "Cabelo penteado para trás",
+    "Olhos castanhos",
+    "Sobrancelhas espessas",
+    "Bigode",
+    "Cavanhaque",
+    "Barba rala",
+    "Brincos",
+    "Argolas prateadas",
+    "Beleza masculina",
+    "Editorial",
+    "Moda contemporânea",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele clara a morena-clara, de subtom quente; cabelo castanho-escuro, curto nas laterais e mais longo no topo, espesso e penteado para trás com volume e textura; olhos castanho-escuros; sobrancelhas escuras, espessas e bem definidas; rosto oval levemente alongado; nariz reto; lábios médios a cheios; bigode escuro, cheio e bem delineado, com pequena área de barba sob o lábio inferior e cavanhaque curto conectado a uma barba rala no queixo e mandíbula; múltiplos brincos pequenos e argolas prateadas nas duas orelhas; expressão neutra e olhar direto.",
    "fotos": {
-    "capa": "neural-vicente-capa.jpg",
+    "capa": "neural-vicente-almeida-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-vicente-capa.jpg",
+     "src": "neural-vicente-almeida-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -1735,13 +2102,16 @@
    ]
   },
   {
-   "id": "otto",
+   "id": "otto-weber",
    "codigo": "GM-040",
-   "nome": "Otto",
+   "nome": "Otto Weber",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    24,
+    26
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -1749,16 +2119,38 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Pele clara",
+    "Subtom neutro",
+    "Cabelo loiro-escuro",
+    "Cabelo curto",
+    "Cabelo texturizado",
+    "Topo volumoso",
+    "Olhos verde-avelã",
+    "Sobrancelhas cheias",
+    "Bigode",
+    "Barba curta",
+    "Barba aparada",
+    "Mandíbula definida",
+    "Beleza masculina",
+    "Editorial",
+    "Moda contemporânea",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele clara de subtom neutro a levemente quente; cabelo loiro-escuro a castanho-claro, curto, com textura e volume no topo e laterais mais baixas; olhos verde-avelã; sobrancelhas castanho-claras, cheias e relativamente retas; rosto oval levemente arredondado, com mandíbula definida; nariz reto de largura média; lábios cheios; bigode castanho-claro conectado à barba curta e aparada, com maior densidade no queixo e mandíbula; expressão neutra e olhar direto.",
    "fotos": {
-    "capa": "neural-otto-capa.jpg",
+    "capa": "neural-otto-weber-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-otto-capa.jpg",
+     "src": "neural-otto-weber-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -1771,13 +2163,16 @@
    ]
   },
   {
-   "id": "jamal",
+   "id": "jamal-brooks",
    "codigo": "GM-041",
-   "nome": "Jamal",
+   "nome": "Jamal Brooks",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    25,
+    27
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -1785,16 +2180,39 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Pele marrom",
+    "Subtom quente",
+    "Cabelo preto",
+    "Cabelo crespo",
+    "Cabelo curto",
+    "Topo volumoso",
+    "Degradê baixo",
+    "Olhos castanho-escuros",
+    "Sobrancelhas espessas",
+    "Barba cheia",
+    "Barba aparada",
+    "Bigode",
+    "Mandíbula marcada",
+    "Beleza masculina",
+    "Editorial",
+    "Moda contemporânea",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele marrom média a escura, de subtom quente; cabelo preto, curto, muito crespo e denso, com topo arredondado e laterais em degradê baixo; olhos castanho-escuros; sobrancelhas pretas, espessas e bem definidas; rosto oval a levemente quadrado; nariz de largura média e ponta arredondada; lábios cheios; barba preta, cheia e bem aparada, conectada ao bigode; mandíbula marcada; expressão neutra e olhar direto.",
    "fotos": {
-    "capa": "neural-jamal-capa.jpg",
+    "capa": "neural-jamal-brooks-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-jamal-capa.jpg",
+     "src": "neural-jamal-brooks-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -1807,13 +2225,16 @@
    ]
   },
   {
-   "id": "daniel",
+   "id": "daniel-kim",
    "codigo": "GM-042",
-   "nome": "Daniel",
+   "nome": "Daniel Kim",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    24,
+    26
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -1821,16 +2242,36 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Descendente de coreanos",
+    "Brasileiro",
+    "Cabelo preto",
+    "Cabelo curto",
+    "Cabelo penteado para trás",
+    "Olhos castanho-escuros",
+    "Sobrancelhas cheias",
+    "Rosto oval",
+    "Mandíbula definida",
+    "Sem barba",
+    "Beleza masculina",
+    "Editorial",
+    "Presença contemporânea",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Brasileiro, descendente de coreanos; pele clara a média, de subtom quente; cabelo preto, curto a médio, espesso e penteado para trás com volume natural; olhos castanho-escuros; sobrancelhas escuras, cheias e retas; rosto oval levemente alongado; maçãs do rosto discretas; mandíbula definida, nariz reto e lábios médios; sem barba aparente; expressão serena com leve sorriso e olhar direto.",
    "fotos": {
-    "capa": "neural-daniel-capa.jpg",
+    "capa": "neural-daniel-kim-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-daniel-capa.jpg",
+     "src": "neural-daniel-kim-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -1843,13 +2284,16 @@
    ]
   },
   {
-   "id": "bianca",
+   "id": "bianca-ornelas",
    "codigo": "GM-043",
-   "nome": "Bianca",
+   "nome": "Bianca Ornelas",
    "categoria": "neural",
    "situacao": "Disponível",
-   "ativo": false,
-   "idade": null,
+   "ativo": true,
+   "idade": [
+    26,
+    28
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -1857,16 +2301,37 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Plus size",
+    "Corpo curvilíneo",
+    "Silhueta fuller",
+    "Pele clara a média",
+    "Subtom quente",
+    "Cabelo castanho-escuro",
+    "Cabelo longo",
+    "Ondas suaves",
+    "Olhos castanho-mel",
+    "Sobrancelhas marcadas",
+    "Rosto oval arredondado",
+    "Beleza contemporânea",
+    "Editorial",
+    "Moda inclusiva",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele clara a média, de subtom quente; cabelo castanho-escuro, longo, com ondas suaves e volume natural, repartido ao meio; olhos castanhos claros, entre mel e avelã; sobrancelhas castanhas, cheias e bem definidas; rosto oval arredondado, bochechas cheias, mandíbula suave, nariz delicado e reto e lábios médios e volumosos; corpo plus size, com silhueta curvilínea e ombros proporcionais; expressão tranquila, confiante e olhar direto.",
    "fotos": {
-    "capa": "neural-bianca-capa.jpg",
+    "capa": "neural-bianca-ornelas-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-bianca-capa.jpg",
+     "src": "neural-bianca-ornelas-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -1879,13 +2344,16 @@
    ]
   },
   {
-   "id": "leticia",
+   "id": "leticia-duarte",
    "codigo": "GM-044",
-   "nome": "Letícia",
+   "nome": "Letícia Duarte",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -1893,16 +2361,35 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Pele clara a média",
+    "Cabelo castanho médio",
+    "Cabelo longo",
+    "Cabelo cacheado",
+    "Cachos definidos",
+    "Cabelo volumoso",
+    "Olhos verde-azulados",
+    "Sobrancelhas naturais",
+    "Rosto oval",
+    "Beleza contemporânea",
+    "Editorial",
+    "Moda",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele clara a média, de subtom neutro a quente; cabelo castanho médio, longo, muito volumoso e cacheado, com cachos definidos e textura natural, repartido próximo ao centro; olhos claros, entre verde e azul acinzentado; sobrancelhas castanhas, naturais e suavemente definidas; rosto oval levemente arredondado, maçãs do rosto suaves, nariz delicado e reto e lábios médios; traços delicados e equilibrados; expressão serena e olhar direto.",
    "fotos": {
-    "capa": "neural-leticia-capa.jpg",
+    "capa": "neural-leticia-duarte-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-leticia-capa.jpg",
+     "src": "neural-leticia-duarte-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -1915,13 +2402,16 @@
    ]
   },
   {
-   "id": "rita",
+   "id": "rita-navarro",
    "codigo": "GM-045",
-   "nome": "Rita",
+   "nome": "Rita Navarro",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    24,
+    26
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -1929,16 +2419,35 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Pele clara a média",
+    "Cabelo castanho-escuro",
+    "Reflexos castanhos",
+    "Cabelo médio",
+    "Ondas suaves",
+    "Olhos castanhos",
+    "Sobrancelhas definidas",
+    "Sardas discretas",
+    "Rosto oval",
+    "Beleza natural",
+    "Editorial",
+    "Moda",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele clara a média, subtom quente; cabelo castanho-escuro com reflexos castanhos mais claros, comprimento médio na altura dos ombros, levemente ondulado e repartido ao meio; olhos castanhos, sobrancelhas cheias e bem definidas; rosto oval, maçãs do rosto suaves, nariz delicado e lábios médios com contorno definido; pequenas sardas discretas no nariz e nas bochechas.",
    "fotos": {
-    "capa": "neural-rita-capa.jpg",
+    "capa": "neural-rita-navarro-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-rita-capa.jpg",
+     "src": "neural-rita-navarro-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -1951,13 +2460,16 @@
    ]
   },
   {
-   "id": "luana",
+   "id": "luana-ribeiro",
    "codigo": "GM-046",
-   "nome": "Luana",
+   "nome": "Luana Ribeiro",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -1965,16 +2477,36 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Pele clara a média",
+    "Subtom quente",
+    "Cabelo castanho-claro",
+    "Reflexos dourados",
+    "Rabo de cavalo alto",
+    "Mechas frontais",
+    "Olhos castanho-mel",
+    "Sobrancelhas marcadas",
+    "Rosto oval",
+    "Traços equilibrados",
+    "Beleza contemporânea",
+    "Editorial",
+    "Presença digital",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele clara a média, de subtom quente; cabelo castanho-claro com reflexos dourados, preso em rabo de cavalo alto e volumoso, com mechas soltas contornando o rosto; olhos castanhos claros, com nuances de mel; sobrancelhas castanhas, cheias e bem definidas; rosto oval; maçãs do rosto suaves; nariz delicado e reto; lábios médios e bem delineados; traços equilibrados; expressão confiante e olhar direto.",
    "fotos": {
-    "capa": "neural-luana-capa.jpg",
+    "capa": "neural-luana-ribeiro-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-luana-capa.jpg",
+     "src": "neural-luana-ribeiro-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -1987,13 +2519,16 @@
    ]
   },
   {
-   "id": "alyssa",
+   "id": "alyssa-carter",
    "codigo": "GM-047",
-   "nome": "Alyssa",
+   "nome": "Alyssa Carter",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -2001,16 +2536,38 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Pele morena clara",
+    "Subtom quente",
+    "Cabelo castanho-escuro",
+    "Reflexos acobreados",
+    "Cabelo longo",
+    "Cabelo cacheado",
+    "Cachos volumosos",
+    "Risca central",
+    "Olhos castanhos",
+    "Sobrancelhas cheias",
+    "Sardas",
+    "Lábios cheios",
+    "Beleza natural",
+    "Editorial",
+    "Moda contemporânea",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele morena clara a média, de subtom quente; cabelo castanho-escuro com reflexos castanho-acobreados, longo, muito volumoso e cacheado, com cachos definidos e risca central; olhos castanhos; sobrancelhas escuras, cheias e bem desenhadas; rosto oval com maçãs do rosto suaves; nariz delicado; lábios cheios; sardas discretas sobre o nariz e parte superior das bochechas; expressão neutra e olhar direto.",
    "fotos": {
-    "capa": "neural-alyssa-capa.jpg",
+    "capa": "neural-alyssa-carter-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-alyssa-capa.jpg",
+     "src": "neural-alyssa-carter-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -2023,13 +2580,16 @@
    ]
   },
   {
-   "id": "thabata",
+   "id": "thabata-nogueira",
    "codigo": "GM-048",
-   "nome": "Thabata",
+   "nome": "Thabata Nogueira",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    20,
+    22
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -2037,16 +2597,36 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Pele clara",
+    "Subtom neutro",
+    "Cabelo loiro",
+    "Raiz escura",
+    "Cabelo longo",
+    "Cabelo cacheado",
+    "Cachos soltos",
+    "Volume natural",
+    "Olhos castanho-claros",
+    "Sobrancelhas claras",
+    "Beleza natural",
+    "Maquiagem minimalista",
+    "Editorial",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele clara de subtom neutro a levemente quente; cabelo loiro-escuro a loiro-médio, com raiz um pouco mais escura, longo, muito volumoso e cacheado, em cachos soltos com textura natural; olhos castanho-claros; sobrancelhas claras e naturais; rosto oval levemente alongado; traços delicados, nariz reto e pequeno, lábios médios; maquiagem mínima e expressão serena.",
    "fotos": {
-    "capa": "neural-thabata-capa.jpg",
+    "capa": "neural-thabata-nogueira-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-thabata-capa.jpg",
+     "src": "neural-thabata-nogueira-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -2059,13 +2639,16 @@
    ]
   },
   {
-   "id": "raissa",
+   "id": "raissa-nogueira",
    "codigo": "GM-049",
-   "nome": "Raíssa",
+   "nome": "Raíssa Nogueira",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -2073,16 +2656,35 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Pele clara",
+    "Cabelo loiro-claro",
+    "Cabelo longo",
+    "Cabelo crespo/cacheado",
+    "Textura natural",
+    "Cabelo volumoso",
+    "Olhos verde-avelã",
+    "Piercing no nariz",
+    "Rosto oval",
+    "Beleza natural",
+    "Editorial",
+    "Moda",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele clara, com subtom neutro a levemente quente; cabelo loiro-claro, muito volumoso, longo e crespo/cacheado, com textura natural e bastante expansão; olhos claros, entre verde e avelã; sobrancelhas claras e naturais; rosto oval com contornos suaves, nariz delicado com pequeno piercing na narina, lábios médios e sorriso discreto; pequenas joias na orelha.",
    "fotos": {
-    "capa": "neural-raissa-capa.jpg",
+    "capa": "neural-raissa-nogueira-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-raissa-capa.jpg",
+     "src": "neural-raissa-nogueira-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -2095,13 +2697,16 @@
    ]
   },
   {
-   "id": "yasmin",
+   "id": "yasmin-alencar",
    "codigo": "GM-050",
-   "nome": "Yasmin",
+   "nome": "Yasmin Alencar",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -2109,16 +2714,40 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Pele morena",
+    "Subtom quente",
+    "Cabelo preto",
+    "Cabelo longo",
+    "Cabelo ondulado",
+    "Cabelo volumoso",
+    "Risca lateral",
+    "Mechas frontais",
+    "Olhos castanho-escuros",
+    "Sobrancelhas marcadas",
+    "Rosto oval",
+    "Lábios definidos",
+    "Maquiagem quente",
+    "Acessórios dourados",
+    "Beleza contemporânea",
+    "Moda feminina",
+    "Beauty",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele morena média a escura, de subtom quente; cabelo preto, longo, volumoso e ondulado, com risca levemente lateral e mechas frontais soltas; olhos castanho-escuros; sobrancelhas escuras, cheias e bem definidas; rosto oval levemente alongado, maçãs do rosto suaves, nariz delicado e reto, lábios médios a cheios; maquiagem em tons quentes, com delineado e destaque suave nos olhos; brincos discretos; colares dourados em camadas; expressão confiante, com leve sorriso e olhar direto.",
    "fotos": {
-    "capa": "neural-yasmin-capa.jpg",
+    "capa": "neural-yasmin-alencar-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-yasmin-capa.jpg",
+     "src": "neural-yasmin-alencar-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -2131,13 +2760,16 @@
    ]
   },
   {
-   "id": "laisa",
+   "id": "laisa-medeiros",
    "codigo": "GM-051",
-   "nome": "Laisa",
+   "nome": "Laisa Medeiros",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    25
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -2145,16 +2777,41 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Pele morena clara",
+    "Subtom quente",
+    "Cabelo castanho-acobreado",
+    "Reflexos caramelo",
+    "Raiz escura",
+    "Cabelo longo",
+    "Cabelo cacheado",
+    "Cachos definidos",
+    "Cabelo volumoso",
+    "Olhos castanhos",
+    "Beleza natural",
+    "Haircare",
+    "Cabelos cacheados",
+    "Finalização capilar",
+    "Skincare",
+    "Cosméticos",
+    "Maquiagem",
+    "Moda feminina",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele morena clara a média, de subtom quente; cabelos longos, muito volumosos e cacheados, em tom castanho-claro acobreado/caramelo, com raiz castanha mais escura e textura bem definida; olhos castanhos; sobrancelhas naturais, de espessura média; rosto oval, com traços suaves; nariz delicado; lábios médios e bem definidos; pequenas pintas/sardas discretas no rosto; expressão serena e olhar direto.",
    "fotos": {
-    "capa": "neural-laisa-capa.jpg",
+    "capa": "neural-laisa-medeiros-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-laisa-capa.jpg",
+     "src": "neural-laisa-medeiros-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -2167,13 +2824,16 @@
    ]
   },
   {
-   "id": "livia",
+   "id": "livia-whitmore",
    "codigo": "GM-052",
-   "nome": "Lívia",
+   "nome": "Lívia Whitmore",
    "categoria": "neural",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    25
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -2181,16 +2841,39 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Feminino"
+    "Feminino",
+    "Ruiva",
+    "Cabelo acobreado",
+    "Cabelo longo",
+    "Cabelo ondulado",
+    "Olhos verdes",
+    "Olhos claros",
+    "Sardas",
+    "Pele clara",
+    "Beleza natural",
+    "Traços delicados",
+    "Beleza",
+    "Haircare",
+    "Skincare",
+    "Cosméticos",
+    "Maquiagem",
+    "Moda feminina",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ],
-   "bio": "",
+   "bio": "Pele clara, de subtom neutro a quente; cabelos ruivos acobreados, longos, volumosos e levemente ondulados, com risca central; olhos verde-acinzentados; sobrancelhas ruivas, naturais e definidas; sardas visíveis sobre o nariz e as maçãs do rosto; rosto oval, com traços delicados; nariz fino; lábios médios e bem definidos; expressão serena e olhar direto.",
    "fotos": {
-    "capa": "neural-livia-capa.jpg",
+    "capa": "neural-livia-whitmore-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "neural-livia-capa.jpg",
+     "src": "neural-livia-whitmore-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -2200,6 +2883,65 @@
     "Campanhas",
     "Editoriais",
     "Beleza e acessórios"
+   ]
+  },
+  {
+   "id": "pedro-lacerda",
+   "codigo": "GM-075",
+   "categoria": "neural",
+   "situacao": "Disponível",
+   "ativo": false,
+   "aparencia": "",
+   "altura": "",
+   "proporcoes": "",
+   "cabelo": "",
+   "olhos": "",
+   "distintivos": "",
+   "fotos": {
+    "capa": "neural-pedro-lacerda-capa.jpg",
+    "hover": ""
+   },
+   "portfolio": [
+    {
+     "src": "neural-pedro-lacerda-capa.jpg",
+     "tipo": "retrato"
+    }
+   ],
+   "aplicacoes": [
+    "E-commerce",
+    "Catálogos",
+    "Campanhas",
+    "Editoriais",
+    "Beleza e acessórios"
+   ],
+   "nome": "Pedro Lacerda",
+   "idade": [
+    24,
+    26
+   ],
+   "bio": "Pele clara a média, de subtom quente; cabelo castanho-escuro, espesso e volumoso, com textura ondulada e comprimento médio no topo, penteado para trás e com mechas castanho-claras; olhos claros, entre verde e avelã; sobrancelhas escuras, grossas e definidas; rosto oval levemente anguloso, mandíbula marcada, nariz reto, lábios médios; barba curta e aparada com bigode discreto; expressão serena e olhar direto.",
+   "tags": [
+    "Masculino",
+    "Pele clara a média",
+    "Subtom quente",
+    "Cabelo castanho-escuro",
+    "Cabelo ondulado",
+    "Cabelo volumoso",
+    "Mechas claras",
+    "Olhos verde-avelã",
+    "Sobrancelhas grossas",
+    "Barba curta",
+    "Mandíbula marcada",
+    "Beleza masculina",
+    "Editorial",
+    "Moda contemporânea",
+    "Comercial",
+    "Publicidade",
+    "E-commerce",
+    "Lifestyle",
+    "Catálogo",
+    "Campanha",
+    "Versatilidade"
    ]
   },
   {
@@ -2745,13 +3487,16 @@
    "ativo": true
   },
   {
-   "id": "yan",
+   "id": "yan-kim-min-jae",
    "codigo": "GM-065",
-   "nome": "Yan",
+   "nome": "Yan Kim Min-Jae",
    "categoria": "offmodel",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    24,
+    26
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -2759,16 +3504,28 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Pele clara",
+    "Cabelo platinado",
+    "Cabelo assimétrico",
+    "Topo volumoso",
+    "Olhos castanho-escuros",
+    "Sobrancelhas grossas",
+    "Sardas",
+    "Rosto oval alongado",
+    "Mandíbula definida",
+    "Beleza andrógina",
+    "Editorial",
+    "Fashion"
    ],
-   "bio": "",
+   "bio": "Pele clara, subtom neutro; cabelo platinado/prateado, curto a médio, com laterais mais curtas e topo volumoso penteado de forma assimétrica; olhos castanho-escuros; sobrancelhas pretas, grossas e retas; rosto oval alongado, mandíbula definida, nariz reto e lábios médios; sardas marcadas concentradas sobre o nariz e as bochechas.",
    "fotos": {
-    "capa": "offmodel-yan-capa.jpg",
+    "capa": "offmodel-yan-kim-min-jae-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "offmodel-yan-capa.jpg",
+     "src": "offmodel-yan-kim-min-jae-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -2781,13 +3538,16 @@
    ]
   },
   {
-   "id": "theo",
+   "id": "theo-durand",
    "codigo": "GM-066",
-   "nome": "Theo",
+   "nome": "Théo Durand",
    "categoria": "offmodel",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    22,
+    24
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -2795,16 +3555,28 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Pele marrom",
+    "Cabelo preto",
+    "Locs",
+    "Cabelo médio",
+    "Olhos castanho-escuros",
+    "Sobrancelhas cheias",
+    "Rosto oval alongado",
+    "Traços naturais",
+    "Beleza contemporânea",
+    "Editorial",
+    "Fashion",
+    "Diversidade"
    ],
-   "bio": "",
+   "bio": "Pele marrom média a escura, com subtom quente; cabelo preto em locs médios, volumosos, repartidos aproximadamente ao centro e emoldurando o rosto; olhos castanho-escuros; sobrancelhas escuras, cheias e naturais; rosto oval alongado, nariz de dorso reto, lábios médios a cheios e mandíbula suavemente marcada; expressão serena e traços equilibrados.",
    "fotos": {
-    "capa": "offmodel-theo-capa.jpg",
+    "capa": "offmodel-theo-durand-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "offmodel-theo-capa.jpg",
+     "src": "offmodel-theo-durand-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -2817,13 +3589,16 @@
    ]
   },
   {
-   "id": "caue",
+   "id": "caue-azevedo",
    "codigo": "GM-067",
-   "nome": "Cauê",
+   "nome": "Cauê Azevedo",
    "categoria": "offmodel",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    20,
+    22
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -2831,16 +3606,26 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Cabelo loiro-platinado",
+    "Cabelo curto",
+    "Olhos mel",
+    "Sobrancelhas escuras",
+    "Contraste de cabelo e sobrancelha",
+    "Pele morena clara",
+    "Beleza alternativa",
+    "Visual contemporâneo",
+    "Editorial",
+    "Fashion"
    ],
-   "bio": "",
+   "bio": "Pele morena clara de subtom quente; cabelo loiro-platinado quase branco, curto e uniforme, com textura levemente ondulada; olhos castanho-claros com nuances de mel; sobrancelhas escuras e marcadas, criando contraste com o cabelo; rosto oval levemente alongado, mandíbula definida, nariz reto e lábios cheios; expressão neutra e olhar direto.",
    "fotos": {
-    "capa": "offmodel-caue-capa.jpg",
+    "capa": "offmodel-caue-azevedo-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "offmodel-caue-capa.jpg",
+     "src": "offmodel-caue-azevedo-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -2853,13 +3638,16 @@
    ]
   },
   {
-   "id": "rafael",
+   "id": "rafael-monteiro",
    "codigo": "GM-068",
-   "nome": "Rafael",
+   "nome": "Rafael Monteiro",
    "categoria": "offmodel",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    20,
+    22
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -2867,16 +3655,29 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Tranças nagô",
+    "Cornrows",
+    "Cabelo preto",
+    "Cabelo trançado",
+    "Pele marrom",
+    "Olhos castanho-escuros",
+    "Sobrancelhas grossas",
+    "Rosto oval",
+    "Lábios cheios",
+    "Beleza singular",
+    "Estética urbana",
+    "Singularidade",
+    "OFFMODEL"
    ],
-   "bio": "",
+   "bio": "Pele marrom média a escura, de subtom quente; cabelo preto, trançado em cornrows (tranças nagô) rente ao couro cabeludo, com divisão central e desenho simétrico; olhos castanho-escuros; sobrancelhas pretas, grossas e bem definidas; rosto oval levemente alongado; nariz de base média; lábios cheios; rosto sem barba; expressão neutra e olhar direto.",
    "fotos": {
-    "capa": "offmodel-rafael-capa.jpg",
+    "capa": "offmodel-rafael-monteiro-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "offmodel-rafael-capa.jpg",
+     "src": "offmodel-rafael-monteiro-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -2889,13 +3690,16 @@
    ]
   },
   {
-   "id": "javier",
+   "id": "javier-morales",
    "codigo": "GM-069",
-   "nome": "Javier",
+   "nome": "Javier Morales",
    "categoria": "offmodel",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    24,
+    26
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -2903,16 +3707,29 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Cabelo castanho-escuro",
+    "Cabelo médio",
+    "Cabelo ondulado",
+    "Cabelo em camadas",
+    "Olhos avelã",
+    "Sobrancelhas marcadas",
+    "Bigode",
+    "Cavanhaque",
+    "Barba curta",
+    "Traços marcantes",
+    "Beleza alternativa",
+    "Estética urbana",
+    "OFFMODEL"
    ],
-   "bio": "",
+   "bio": "Pele clara de subtom quente; cabelo castanho-escuro, médio, volumoso, levemente ondulado, com camadas e comprimento maior na nuca; olhos castanho-avelã; sobrancelhas escuras, grossas e definidas; rosto oval alongado; nariz reto; lábios médios; bigode cheio conectado a barba curta no queixo e contorno do maxilar; expressão neutra e olhar direto.",
    "fotos": {
-    "capa": "offmodel-javier-capa.jpg",
+    "capa": "offmodel-javier-morales-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "offmodel-javier-capa.jpg",
+     "src": "offmodel-javier-morales-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -2925,13 +3742,16 @@
    ]
   },
   {
-   "id": "nicolas",
+   "id": "nicolas-falcao",
    "codigo": "GM-070",
-   "nome": "Nicolas",
+   "nome": "Nicolas Falcão",
    "categoria": "offmodel",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    18,
+    21
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -2939,16 +3759,30 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Pele marrom",
+    "Cabelo preto",
+    "Locs",
+    "Cabelo natural",
+    "Textura crespa",
+    "Olhos castanho-escuros",
+    "Sobrancelhas cheias",
+    "Lábios cheios",
+    "Rosto sem barba",
+    "Beleza singular",
+    "Estética urbana",
+    "Identidade visual particular",
+    "Diversidade estética",
+    "OFFMODEL"
    ],
-   "bio": "",
+   "bio": "Pele marrom média a escura, de subtom quente; cabelo preto, em locs curtos a médios, com textura espessa e pontas soltas em diferentes direções; olhos castanho-escuros; sobrancelhas escuras, cheias e naturais; rosto oval levemente arredondado, com mandíbula suave; nariz de base média; lábios cheios; rosto sem barba; expressão neutra e olhar direto.",
    "fotos": {
-    "capa": "offmodel-nicolas-capa.jpg",
+    "capa": "offmodel-nicolas-falcao-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "offmodel-nicolas-capa.jpg",
+     "src": "offmodel-nicolas-falcao-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -2961,13 +3795,16 @@
    ]
   },
   {
-   "id": "benicio",
+   "id": "benicio-ferraz",
    "codigo": "GM-071",
-   "nome": "Benício",
+   "nome": "Benício Ferraz",
    "categoria": "offmodel",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    20,
+    22
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -2975,16 +3812,30 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Loiro-platinado",
+    "Cabelo curto",
+    "Cabelo desfiado",
+    "Cabelo texturizado",
+    "Sobrancelhas escuras",
+    "Contraste de cores",
+    "Sardas",
+    "Olhos castanhos",
+    "Bigode fino",
+    "Brinco",
+    "Corrente",
+    "Beleza alternativa",
+    "Visual urbano",
+    "OFFMODEL"
    ],
-   "bio": "",
+   "bio": "Pele clara de subtom neutro a quente, com sardas discretas no nariz e nas bochechas; cabelo loiro-platinado, curto, com textura levemente ondulada e acabamento desfiado; olhos castanhos; sobrancelhas escuras, grossas e contrastantes com o cabelo; rosto oval levemente alongado; nariz reto; lábios médios; bigode fino e discreto; pequeno brinco na orelha esquerda e corrente metálica.",
    "fotos": {
-    "capa": "offmodel-benicio-capa.jpg",
+    "capa": "offmodel-benicio-ferraz-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "offmodel-benicio-capa.jpg",
+     "src": "offmodel-benicio-ferraz-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -2997,13 +3848,16 @@
    ]
   },
   {
-   "id": "tadeu",
+   "id": "tadeu-valenca",
    "codigo": "GM-072",
-   "nome": "Tadeu",
+   "nome": "Tadeu Valença",
    "categoria": "offmodel",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    20,
+    22
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -3011,16 +3865,26 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Pele com sardas",
+    "Cabelo castanho-escuro",
+    "Cabelo curto repicado",
+    "Franja",
+    "Olhos castanhos",
+    "Bigode fino",
+    "Beleza natural",
+    "Traços jovens",
+    "Editorial",
+    "Fashion"
    ],
-   "bio": "",
+   "bio": "Pele clara a média, com sardas visíveis no rosto e subtom levemente quente; cabelo castanho-escuro, curto e repicado, com franja irregular e nuca um pouco mais comprida; olhos castanhos; sobrancelhas claras a médias e naturais; rosto oval levemente alongado, nariz reto, lábios médios, leve bigode e mandíbula suave.",
    "fotos": {
-    "capa": "offmodel-tadeu-capa.jpg",
+    "capa": "offmodel-tadeu-valenca-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "offmodel-tadeu-capa.jpg",
+     "src": "offmodel-tadeu-valenca-capa.jpg",
      "tipo": "retrato"
     }
    ],
@@ -3033,13 +3897,16 @@
    ]
   },
   {
-   "id": "eduardo",
+   "id": "eduardo-vilar",
    "codigo": "GM-073",
-   "nome": "Eduardo",
+   "nome": "Eduardo Vilar",
    "categoria": "offmodel",
    "situacao": "Disponível",
    "ativo": false,
-   "idade": null,
+   "idade": [
+    20,
+    22
+   ],
    "aparencia": "",
    "altura": "",
    "proporcoes": "",
@@ -3047,16 +3914,26 @@
    "olhos": "",
    "distintivos": "",
    "tags": [
-    "Masculino"
+    "Masculino",
+    "Cabelo rosa",
+    "Cabelo curto",
+    "Cabelo desfiado",
+    "Sobrancelhas descoloridas",
+    "Sardas",
+    "Piercings",
+    "Beleza alternativa",
+    "Visual andrógino",
+    "Editorial",
+    "Offbeat"
    ],
-   "bio": "",
+   "bio": "Pele clara de subtom neutro a levemente quente, com sardas discretas; cabelo rosa pastel, curto, desfiado e volumoso, com textura irregular; sobrancelhas muito claras/descoloridas; olhos castanhos; rosto oval levemente alongado; nariz reto; lábios médios; piercing duplo na sobrancelha e argola pequena na orelha; expressão neutra.",
    "fotos": {
-    "capa": "offmodel-eduardo-capa.jpg",
+    "capa": "offmodel-eduardo-vilar-capa.jpg",
     "hover": ""
    },
    "portfolio": [
     {
-     "src": "offmodel-eduardo-capa.jpg",
+     "src": "offmodel-eduardo-vilar-capa.jpg",
      "tipo": "retrato"
     }
    ],

@@ -179,15 +179,19 @@ section{padding:clamp(64px,9vw,120px) 0;border-bottom:1px solid var(--line)}
 .empty p{margin:0;color:var(--mut);max-width:480px}
 
 /* campaigns */
-.camps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-@media(max-width:900px){.camps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.camps{grid-template-columns:1fr}}
+.camps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.camps{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 10px}}
+.cp .num span{background:rgba(13,13,12,.62);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);padding:4px 9px 4px 10px;border-radius:99px}
+.cp .num span.st{background:var(--lime);color:#111}
+.cp .num span{white-space:nowrap}.cp small em{font-style:normal}
+@media(max-width:620px){.cp .num span:first-child{display:none}.cp .num{justify-content:flex-end}.cp small .gs{display:none}}
+.ednote{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin:8px 0 26px;padding:18px 22px;border:1px dashed var(--line);border-radius:20px;color:var(--mut);font-size:15px}
 .cp{display:block;background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .cp .ph{aspect-ratio:4/5;border-radius:24px}
 .cp .ph img{transition:transform .8s}.cp:hover .ph img{transform:scale(1.03)}
 .cp small{display:block;font:500 12px var(--b);letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-top:14px}
 .cp b{display:block;font:500 clamp(24px,2.4vw,30px)/1.05 var(--d);letter-spacing:-.025em;margin-top:6px}
-.cp span{display:block;font-size:14px;color:var(--mut);margin-top:4px}
+.cp>span{display:block;font-size:14px;color:var(--mut);margin-top:4px}
 
 /* services */
 .dvg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -288,10 +292,10 @@ dl dt:nth-last-child(2),dl dd:last-child{border-bottom:1px solid var(--line)}
 <body>
 
 <!-- Aviso "em construção": para tirar, apague o bloco <div class="obra"> abaixo. -->
-<div class="obra" role="status"><div class="wrap"><i></i><b>Site em construção.</b><span>Estamos finalizando os perfis e as campanhas. Novidades em breve.</span></div></div>
+<div class="obra" role="status"><div class="wrap"><i></i><b>Site em construção.</b><span>Estamos finalizando os perfis e os editoriais. Novidades em breve.</span></div></div>
 <header id="hdr"><div class="wrap">
 <a class="logo" href="#topo" aria-label="Glitch Models, início"><img src="images/logo-glitch-models.png" alt="Glitch Models" width="565" height="227"></a>
-<nav class="mid" id="mnav"><a href="#casting">Casting</a><a href="#campanhas">Campanhas</a><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a></nav>
+<nav class="mid" id="mnav"><a href="#casting">Casting</a><a href="#editoriais">Editoriais</a><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a></nav>
 <div class="hr"><a class="btn sm lime" href="https://glitchstudio.ia.br/" target="_blank" rel="noopener">Glitch Studio ↗</a><button class="mbtn" id="mbtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button></div>
 </div></header>
 
@@ -327,8 +331,8 @@ dl dt:nth-last-child(2),dl dd:last-child{border-bottom:1px solid var(--line)}
 </div></section>
 
 <!-- 04 · CAMPANHAS -->
-<section id="campanhas"><div class="wrap">
-<div class="head"><div><span class="sn"><b>04</b> · PRODUÇÕES</span><h2>Campanhas</h2></div><p>Campanhas, editoriais e produções comerciais realizadas com os talentos do Glitch Models.</p></div>
+<section id="editoriais"><div class="wrap">
+<div class="head"><div><span class="sn"><b>04</b> · GLITCH STUDIO</span><h2>Editoriais</h2></div><p>Editoriais produzidos pela Glitch Studio para apresentar os talentos de cada categoria do casting.</p></div>
 <div id="camps"></div>
 </div></section>
 
@@ -376,7 +380,7 @@ dl dt:nth-last-child(2),dl dd:last-child{border-bottom:1px solid var(--line)}
 <footer><div class="wrap">
 <div class="ft">
 <a class="logo" href="#topo" aria-label="Glitch Models, voltar ao topo"><img src="images/logo-glitch-models.png" alt="Glitch Models" width="565" height="227" loading="lazy"></a>
-<nav class="igs"><a href="#casting">Casting</a><a href="#campanhas">Campanhas</a><a href="https://www.instagram.com/glitch.studio.ai/" target="_blank" rel="noopener">@glitch.studio.ai</a><a href="https://wa.me/5511972030164" target="_blank" rel="noopener">WhatsApp</a></nav>
+<nav class="igs"><a href="#casting">Casting</a><a href="#editoriais">Editoriais</a><a href="https://www.instagram.com/glitch.studio.ai/" target="_blank" rel="noopener">@glitch.studio.ai</a><a href="https://wa.me/5511972030164" target="_blank" rel="noopener">WhatsApp</a></nav>
 <a class="logo" href="https://glitchstudio.ia.br/" target="_blank" rel="noopener" aria-label="Glitch Studio, abre o site em nova aba"><img src="images/logo-glitch-studio.png" alt="Glitch Studio" width="569" height="228" loading="lazy"></a>
 </div>
 <p class="copy">© 2026 Glitch Models® · Um projeto <a href="https://glitchstudio.ia.br/" target="_blank" rel="noopener">Glitch Studio</a> · Todos os modelos são virtuais.</p>
@@ -498,11 +502,13 @@ function touch(){
   requestAnimationFrame(touchPick);
 }
 
-/* ---- campaigns ---- */
+/* ---- editorials (campanhas.json) ---- */
+const camModels=c=>{const ids=c.modelos||[];return ids.length?ids.map(id=>M.find(m=>m.id===id)).filter(Boolean):M.filter(m=>m.categoria===c.categoria)};
 $('#camps').innerHTML=CP.length?`<div class="camps">${CP.map(c=>{
-  const names=(c.modelos||[]).map(id=>(M.find(m=>m.id===id)||{}).nome).filter(Boolean).join(', ');
-  return `<button type="button" class="cp" data-id="${esc(c.id)}">${ph({nome:c.titulo},c.capa,{alt:c.titulo})}<small>${esc([c.tipo,c.ano].filter(Boolean).join(' · '))}</small><b>${esc(c.titulo)}</b>${names?`<span>Com ${esc(names)}</span>`:''}</button>`}).join('')}</div>`
-  :`<div class="empty"><b>Em produção.</b><p>As primeiras campanhas e editoriais com os talentos do Glitch Models estão sendo finalizadas.</p></div>`;
+  const k=cat(c.categoria);
+  const top=`<span class="num"><span>${esc(k?k.nome.toUpperCase():(c.tipo||'EDITORIAL').toUpperCase())}</span>${c.status?`<span class="st">${esc(c.status)}</span>`:''}</span>`;
+  return `<button type="button" class="cp" data-id="${esc(c.id)}">${ph({nome:c.titulo},c.capa,{alt:'Editorial '+c.titulo,top})}<small>${esc([c.tipo||'Editorial',c.ano].filter(Boolean).join(' · '))}<em class="gs"> · Glitch Studio</em></small><b>${esc(c.titulo)}</b>${k?`<span>${esc(k.nome)}</span>`:''}</button>`}).join('')}</div>`
+  :`<div class="empty"><b>Em produção.</b><p>Os primeiros editoriais com os talentos do Glitch Models estão sendo finalizados.</p></div>`;
 
 /* ---- profile ---- */
 function show(html){
@@ -541,21 +547,23 @@ function openModel(i){
   pm.dataset.i=i;
 }
 function openCamp(c){
-  const names=(c.modelos||[]).map(id=>M.find(m=>m.id===id)).filter(Boolean);
-  show(`<span class="sn"><b>${esc(c.tipo||'Campanha')}</b>${c.ano?' · '+esc(c.ano):''}</span><h3 id="pname" style="font-size:clamp(40px,5vw,64px);margin-bottom:16px">${esc(c.titulo)}</h3>
-  ${c.marca?`<p class="bio">${esc(c.marca)}</p>`:''}
-  ${names.length?`<div class="chips">${names.map(m=>`<span class="l" style="cursor:pointer" data-go="${esc(m.id)}">${esc(m.nome)}</span>`).join('')}</div>`:''}
-  <div class="pgrid">${[c.capa].concat(c.imagens||[]).filter(Boolean).map(s=>`<figure data-src="${esc(s)}">${ph({nome:c.titulo},s,{alt:c.titulo})}</figure>`).join('')}</div>`);
+  const k=cat(c.categoria),ms=camModels(c),imgs=c.imagens||[];
+  show(`<span class="sn"><b>${esc((c.tipo||'Editorial').toUpperCase())}</b> · GLITCH STUDIO${k?' · '+esc(k.nome.toUpperCase()):''}${c.ano?' · '+esc(c.ano):''}</span><h3 id="pname" style="font-size:clamp(40px,5vw,64px);margin-bottom:16px">${esc(c.titulo)}</h3>
+  ${c.texto?`<p class="bio">${esc(c.texto)}</p>`:(k?`<p class="bio">${esc(k.conceito)}</p>`:'')}
+  ${imgs.length?'':`<div class="ednote"><span>${esc(c.status||'Em produção')}: as fotos completas deste editorial chegam em breve.</span>${k?`<button type="button" class="btn sm ghost" data-cat="${esc(k.id)}">Ver modelos ${esc(k.nome)} →</button>`:''}</div>`}
+  ${ms.length?`<div class="chips">${ms.map(m=>`<span class="l" style="cursor:pointer" data-go="${esc(m.id)}">${esc(m.nome)}</span>`).join('')}</div>`:''}
+  <div class="pgrid">${[c.capa].concat(imgs).filter(Boolean).map(s=>`<figure data-src="${esc(s)}">${ph({nome:c.titulo},s,{alt:'Editorial '+c.titulo})}</figure>`).join('')}</div>`);
 }
 function close(){
   if(pm.hidden)return;pm.hidden=true;pm.innerHTML='';document.body.classList.remove('lock');
   const h=location.hash.slice(1);
   if(M.some(m=>m.id===h))setHash('casting',true);
-  else if(h.startsWith('c-'))setHash('campanhas',true);
+  else if(h.startsWith('c-'))setHash('editoriais',true);
   if(last&&last.focus)last.focus();
 }
 pm.addEventListener('click',e=>{
   if(e.target===pm||e.target.closest('#px')){close();return}
+  const kc=e.target.closest('[data-cat]');if(kc){close();st.cat=kc.dataset.cat;catCards();grid();setTimeout(()=>document.getElementById('casting').scrollIntoView(),30);return}
   const g=e.target.closest('[data-go]');if(g){go(g.dataset.go);return}
   const t=e.target.closest('[data-pt]');if(t){pm.querySelectorAll('[data-pt]').forEach(x=>x.classList.toggle('on',x===t));$('#pgrid').innerHTML=portfolio(M[pm.dataset.i],t.dataset.pt);return}
   const f=e.target.closest('figure[data-src]');if(f&&!f.querySelector('.miss')){const lb=$('#lb');lb.querySelector('img').src=IMG(f.dataset.src);lb.hidden=false}
